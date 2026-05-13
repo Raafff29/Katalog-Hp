@@ -1,16 +1,16 @@
-# pbm_app
+# Katalog HP - Tugas PBM 2026
+Aplikasi katalog HP berbasis Flutter dengan fitur login, tambah produk, dan hapus produk.
 
-A new Flutter project.
+## Tampilan Aplikasi
 
-## Getting Started
+### Login
+<img width="517" height="908" alt="Halaman Login" src="https://github.com/user-attachments/assets/e06f1e80-303d-47dd-a0a2-edaef026d2aa" />
 
-This project is a starting point for a Flutter application.
+### Katalog Produk
+<img width="526" height="908" alt="Halaman Katalog Produk" src="https://github.com/user-attachments/assets/5133e454-63fd-43a8-aaf5-f2de27f874b7" />
 
-A few resources to get you started if this is your first Flutter project:
+### Tambah Produk
+<img width="533" height="901" alt="Halaman Tambah Produk" src="https://github.com/user-attachments/assets/7caf77f8-fbcb-4ef3-87ae-7b16dd4bec57" />
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Submit Tugas
+<img width="498" height="902" alt="Halaman Submit Tugas" src="https://github.com/user-attachments/assets/5d145ce4-d2ae-46ec-9732-f969a87fc9bc" />
